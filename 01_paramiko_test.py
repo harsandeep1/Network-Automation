@@ -10,7 +10,7 @@ if not username:
     username = 'admin'
     print(f"No username provided, considering default username {username}")
 
-password = getpass(f"Enter Password of the user {username}: ") or "admin"
+password = getpass(f"Enter Password of the user {username}: ")
 
 ssh_client = client.SSHClient()
 ssh_client.set_missing_host_key_policy(client.AutoAddPolicy())
